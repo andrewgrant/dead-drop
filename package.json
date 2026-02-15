@@ -1,0 +1,19 @@
+{
+  "name": "dead-drop",
+  "version": "1.0.0",
+  "description": "Encrypted dead-drop file and message exchange CLI",
+  "main": "src/index.js",
+  "bin": {
+    "dead-drop": "src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/**/*.test.js"
+  },
+  "keywords": ["dead-drop", "encryption", "file-sharing"],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "tar": "^7.4.0",
+    "uuid": "^11.1.0"
+  }
+}
